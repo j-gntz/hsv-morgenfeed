@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>HSV mit Ron</title>
+    <link>https://www.hsv.de/</link>
+    <atom:link href="https://raw.githubusercontent.com/j-gntz/hsv-morgenfeed/refs/heads/main/ron-hsv.xml" rel="self" type="application/rss+xml" />
+    <description>Das tägliche HSV-Abendbriefing mit Nachrichten, Quellen und öffentlich verifizierbaren Social-Media-Beiträgen.</description>
+    <language>de-DE</language>
+    <lastBuildDate>Wed, 23 Dec 2026 17:44:00 +0100</lastBuildDate>
+    <item>
+      <title>HSV-Abendbriefing · 22. Dezember 2026 – Bissi Mouelle und Leipzig-Tickets</title>
+      <link>https://www.hsv.de/news/hsv-bindet-jason-bissi-mouelle</link>
+      <guid isPermaLink="false">urn:ron-hsv-abend:2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 19:20:00 +0100</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;22. Dezember 2026&lt;/strong&gt;&lt;/p&gt;
+&lt;h3&gt;Tickets&lt;/h3&gt;&lt;p&gt;Beim Heimspiel gegen RB Leipzig gibt es erstmals 500 zusätzliche Tickets für HSV-Mitglieder, die zugleich dem Supporters Trust angehören. Der Sonderverkauf dürfte am 4. Januar um 8 Uhr starten; der normale Mitgliedervorverkauf bleibt am 5. Januar um 10 Uhr. &lt;a href=&quot;https://www.hsv.de/news/HSV-splitter&quot;&gt;HSV&lt;/a&gt; · &lt;a href=&quot;https://www.hsv.de/tickets/ticketinfos&quot;&gt;Ticketübersicht&lt;/a&gt;&lt;/p&gt;
+&lt;h3&gt;Kader&lt;/h3&gt;&lt;p&gt;Der 18-jährige, 2,03 Meter große Innenverteidiger Jason Bissi Mouelle hat seinen ersten Profivertrag unterschrieben und sich langfristig an den HSV gebunden. Er absolvierte bereits drei Profispiele. &lt;a href=&quot;https://www.hsv.de/news/hsv-bindet-jason-bissi-mouelle&quot;&gt;HSV&lt;/a&gt;&lt;/p&gt;
+&lt;h3&gt;Transfergerüchte&lt;/h3&gt;&lt;p&gt;Laut MOPO sollen Dresden, Osnabrück und Hannover an einer Leihe von Kofi Amoako interessiert sein. Konkrete Anfragen fehlen bislang. Immanuel Pherai könnte im Winter ablösefrei gehen. Wechsel sind nicht bestätigt. &lt;a href=&quot;https://www.mopo.de/sport/hsv/amoako-und-pherai-vor-hsv-abschied-im-winter-das-sind-die-knackpunkte/5148635&quot;&gt;MOPO&lt;/a&gt;&lt;/p&gt;
+&lt;h3&gt;HSV-Frauen&lt;/h3&gt;&lt;p&gt;Das Nordderby gegen Werder findet am 7. Februar um 16 Uhr im Volkspark statt. Tickets gibt es ab 10 Euro. &lt;a href=&quot;https://www.hsv.de/news/nordderby-am-sonntag-dfb-terminiert-spieltage-16-bis-19&quot;&gt;HSV&lt;/a&gt;&lt;/p&gt;
+&lt;h3&gt;Social Media&lt;/h3&gt;&lt;p&gt;Auf X und Instagram konnten für diese Ausgabe keine weiteren relevanten öffentlichen Beiträge verifiziert werden.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
